@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Publications on Oriana Chafe</title>
-		<link>/publications/</link>
+		<link>https://ochafe.github.io/publications/</link>
 		<description>Recent content in Publications on Oriana Chafe</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,12 +10,12 @@
 		
 		
 		
-			<atom:link href="/publications/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://ochafe.github.io/publications/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Publications</title>
-				<link>/publications/my-second-post/</link>
+				<link>https://ochafe.github.io/publications/my-second-post/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>/publications/my-second-post/</guid>
+				<guid>https://ochafe.github.io/publications/my-second-post/</guid>
 				<description>&lt;p&gt;I like to study things like:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;plants&lt;/li&gt;&#xA;&lt;li&gt;fire&lt;/li&gt;&#xA;&lt;li&gt;data visualization&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 	</channel>

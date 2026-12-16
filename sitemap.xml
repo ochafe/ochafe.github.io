@@ -2,20 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/categories/</loc>
+    <loc>https://ochafe.github.io/categories/</loc>
   </url><url>
-    <loc>/dataset_list/</loc>
+    <loc>https://ochafe.github.io/dataset_list/</loc>
   </url><url>
-    <loc>/publication_list/</loc>
+    <loc>https://ochafe.github.io/publication_list/</loc>
   </url><url>
-    <loc>/publications/</loc>
+    <loc>https://ochafe.github.io/publications/</loc>
   </url><url>
-    <loc>/publications/my-second-post/</loc>
+    <loc>https://ochafe.github.io/publications/my-second-post/</loc>
   </url><url>
-    <loc>/research/</loc>
+    <loc>https://ochafe.github.io/research/</loc>
   </url><url>
-    <loc>/research/my-first-post/</loc>
+    <loc>https://ochafe.github.io/research/my-first-post/</loc>
   </url><url>
-    <loc>/tags/</loc>
+    <loc>https://ochafe.github.io/tags/</loc>
   </url>
 </urlset>
