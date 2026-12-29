@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Oriana Chafe</title>
+		<link>https://ochafe.github.io/</link>
+		<description>Recent content on Oriana Chafe</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ochafe.github.io/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Datasets</title>
+				<link>https://ochafe.github.io/dataset_list/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ochafe.github.io/dataset_list/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Chafe, O.&lt;/strong&gt;, Torn, M., &amp;amp; Breen, A. (2024). &lt;em&gt;Shrub Seedling Experiment: Environmental Conditions, Vegetation Composition, and Seedling Recruitment, Seward Peninsula, Alaska, 2018-2019.&lt;/em&gt; Next Generation Ecosystems Experiment-Arctic, Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (US). &lt;a href=&#34;https://doi.org/10.5440/1785119&#34;&gt;https://doi.org/10.5440/1785119&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Torn, M., &lt;strong&gt;Chafe, O.&lt;/strong&gt;, Curtis, B., &amp;amp; Vaughn, L. (2024). &lt;em&gt;NGEE Arctic Tram: Periodic Soil CO2 and CH4 Flux Chamber Measurements across Polygonal Tundra, Utqiagvik (Barrow), Alaska, 2014-2017.&lt;/em&gt; Next Generation Ecosystems Experiment-Arctic, Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (US). &lt;a href=&#34;https://doi.org/10.5440/1632335&#34;&gt;https://doi.org/10.5440/1632335&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Publications</title>
+				<link>https://ochafe.github.io/publication_list/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ochafe.github.io/publication_list/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Chafe, O. E.&lt;/strong&gt;, &amp;amp; Fried, J. S. (2025). Wildfire-initiated dead wood legacies: Post-fire habitat and fuels trajectories in westside Pacific Northwest forests, USA. Forest Ecology and Management, 595. &lt;a href=&#34;https://doi.org/10.1016/j.foreco.2025.123003&#34;&gt;https://doi.org/10.1016/j.foreco.2025.123003&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Torn, M. S., Abramoff, R. Z., Vaughn, L. J. S., &lt;strong&gt;Chafe, O. E.&lt;/strong&gt;, Curtis, J. B., &amp;amp; Zhu, B. (2025). Large emissions of CO2 and CH4 due to active-layer warming in Arctic tundra. Nature Communications , 16(1). &lt;a href=&#34;https://doi.org/10.1038/s41467-024-54990-9&#34;&gt;https://doi.org/10.1038/s41467-024-54990-9&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Newman, E. A., Wilber, M. Q., Génin, A., &lt;strong&gt;Chafe, O. E.&lt;/strong&gt;, Houskeeper, H. F., Lee, S., Berlow, E. L., &amp;amp; Harte, J. (2025). Developing a macroecology for human-altered ecosystems. Ecography, 1–14. &lt;a href=&#34;https://doi.org/10.1002/ecog.07429&#34;&gt;https://doi.org/10.1002/ecog.07429&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Publications</title>
+				<link>https://ochafe.github.io/publications/my-second-post/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ochafe.github.io/publications/my-second-post/</guid>
+				<description>&lt;p&gt;I like to study things like:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;plants&lt;/li&gt;&#xA;&lt;li&gt;fire&lt;/li&gt;&#xA;&lt;li&gt;data visualization&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Research</title>
+				<link>https://ochafe.github.io/research/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ochafe.github.io/research/</guid>
+				<description>&lt;h2 id=&#34;firewarp-reconstructing-historic-fire-progession&#34;&gt;FireWARP: Reconstructing historic fire progession&lt;/h2&gt;&#xA;&lt;p&gt;&lt;figure&gt;&lt;img src=&#34;https://ochafe.github.io/images/biscuit_fire_weather.png&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;figure&gt;&lt;img src=&#34;https://ochafe.github.io/images/firewarp.png&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&lt;/p&gt;&#xA;&lt;h2 id=&#34;wildfire-initiated-dead-wood-legacies&#34;&gt;Wildfire-initiated dead wood legacies&lt;/h2&gt;&#xA;&lt;figure&gt;&lt;a href=&#34;https://research.fs.usda.gov/download/treesearch/69600.pdf&#34;&gt;&lt;img src=&#34;https://ochafe.github.io/images/dead_wood.png&#34;&gt;&lt;/a&gt;&#xA;&lt;/figure&gt;</description>
+			</item>
+			<item>
+				<title>Research</title>
+				<link>https://ochafe.github.io/research/my-first-post/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ochafe.github.io/research/my-first-post/</guid>
+				<description>&lt;p&gt;I like to study things like:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;plants&lt;/li&gt;&#xA;&lt;li&gt;fire&lt;/li&gt;&#xA;&lt;li&gt;data visualization&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>
