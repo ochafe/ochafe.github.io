@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Datasets on Oriana Chafe</title>
+		<link>http://localhost:1313/datasets/</link>
+		<description>Recent content in Datasets on Oriana Chafe</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/datasets/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Datasets</title>
+				<link>http://localhost:1313/datasets/datasets/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/datasets/datasets/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Chafe, O.&lt;/strong&gt;, Torn, M., &amp;amp; Breen, A. (2024). &lt;em&gt;Shrub Seedling Experiment: Environmental Conditions, Vegetation Composition, and Seedling Recruitment, Seward Peninsula, Alaska, 2018-2019.&lt;/em&gt; Next Generation Ecosystems Experiment-Arctic, Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (US). &lt;a href=&#34;https://doi.org/10.5440/1785119&#34;&gt;https://doi.org/10.5440/1785119&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Torn, M., &lt;strong&gt;Chafe, O.&lt;/strong&gt;, Curtis, B., &amp;amp; Vaughn, L. (2024). &lt;em&gt;NGEE Arctic Tram: Periodic Soil CO2 and CH4 Flux Chamber Measurements across Polygonal Tundra, Utqiagvik (Barrow), Alaska, 2014-2017.&lt;/em&gt; Next Generation Ecosystems Experiment-Arctic, Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (US). &lt;a href=&#34;https://doi.org/10.5440/1632335&#34;&gt;https://doi.org/10.5440/1632335&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
